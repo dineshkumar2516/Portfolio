@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio-website</title>
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <!--link style page-->
+    <link rel="Stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <div class="navbar-section">
+        <nav class="nav-container">
+            <h1>Portfolio</h1>
+
+            <div class="list">
+                <ul class="link">
+                    <li><a href="#ban">Home</a></li>
+                    <li><a href="#abt">About</a></li>
+                    <li><a href="#">Skills</a></li>
+                    <li><a href="#">project</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div id="ban" class="banner">
+        <div class="banner-con">
+            <img src="https://img.freepik.com/free-photo/business-man-owner-company-office_1303-15851.jpg?semt=ais_hybrid&w=740&q=80"
+                alt="">
+
+            <div class="content">
+                <h4>Hello!...My name is</h4>
+                <h1>...Dinesh Kumar,</h1>
+                <p style="text-align: justify;"> a skilled Front-End Developer with expertise in HTML, CSS, JavaScript,
+                    and modern frameworks.
+                    I specialize in creating responsive, visually appealing,
+                    and high-performance websites that deliver smooth user experiences.
+                </p>
+                <a href="dinesh new resume 2.pdf" download="dinesh new resume 2.pdf" class="resume_button">CV
+                    download</a>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div id="abt" class="about">
+
+        <h1>About Me</h1>
+
+        <div class="about_content">
+            <p>I’m Dinesh Kumar, a passionate and detail-oriented Front-End Developer with strong expertise in HTML,
+                CSS, JavaScript, and modern front-end technologies. I specialize in building responsive, visually
+                appealing, and user-focused websites that perform seamlessly across all devices. My approach combines
+                creativity with clean, efficient coding practices to bring designs to life and enhance user engagement.
+                I enjoy transforming complex problems into simple, elegant solutions through thoughtful design and
+                functionality.
+                Staying updated with the latest web trends and tools, I continuously strive to improve my skills and
+                deliver high-quality digital experiences.
+                My goal is to create modern, interactive interfaces that not only look great but also provide smooth,
+                intuitive user journeys.</p>
+            <div class="links_icons">
+                <i class="fa-brands fa-square-github" style="font-size:30px; "></i>
+                <i class="fa-brands fa-linkedin" style="font-size:30px;"></i>
+                <i class="fa-brands fa-square-twitter" style="font-size:30px;"></i>
+                <i class="fa-brands fa-square-instagram" style="font-size:30px;"></i>
+                <i class="fa-brands fa-square-facebook" style="font-size:30px;"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="skills">
+        <h1>Skills</h1>
+        <div class="bar">
+            <span>Html</span>
+            <div class="progresscontainer">
+                <div class="progress_bar">0%</div>
+            </div>
+        </div>
+        <div class="bar">
+            <span>Css</span>
+            <div class="progresscontainer">
+                <div class="progress_bar">0%</div>
+            </div>
+        </div>
+        <div class="bar">
+            <span>Js</span>
+            <div class="progresscontainer">
+                <div class="progress_bar">0%</div>
+            </div>
+        </div>
+        <div class="bar">
+            <span>react</span>
+            <div class="progresscontainer">
+                <div class="progress_bar">0%</div>
+            </div>
+        </div>
+        <div class="bar">
+            <span>Bootstrap</span>
+            <div class="progresscontainer">
+                <div class="progress_bar">0%</div>
+            </div>
+
+        </div>
+
+        <button onclick="level()">Click</button>
+
+    </div>
+
+    <div class="project-container">
+        <h1 class="pro-head">Project</h1>
+        <div class="projects">
+            <div class="pro-image">
+                <img src="Calculator.png" alt="Calculator-image">
+            </div>
+            <div class="content">
+                <h1>Calculator</h1>
+                <p>A stylish and responsive calculator built using HTML, CSS, and JavaScript. It performs basic
+                    arithmetic operations with a glowing modern UI and smooth interactive buttons. Designed to showcase
+                    front-end logic and creative web styling.</p>
+            </div>
+        </div>
+
+        <div class="projects">
+            <div class="pro-image">
+                <img src="Ecom.png" alt="Ecommerce-image">
+            </div>
+            <div class="content">
+                <h1>Ecommerce-Website</h1>
+                <p>A stylish and responsive calculator built using HTML, CSS, and JavaScript. It performs basic
+                    arithmetic operations with a glowing modern UI and smooth interactive buttons. Designed to showcase
+                    front-end logic and creative web styling.</p>
+            </div>
+        </div>
+
+        <div class="projects">
+            <div class="pro-image">
+                <img src="homepage.PNG" alt="HRS-image">
+            </div>
+            <div class="content">
+                <h1>Hotel Reservation System</h1>
+                <p>The Hotel Reservation System is a web-based project developed using HTML, CSS, PHP, and MySQL. It
+                    allows users to view available rooms, make bookings, and manage reservations easily. The admin panel
+                    enables hotel staff to manage rooms, monitor bookings, and maintain customer details efficiently.
+                    This system streamlines hotel operations and enhances the overall booking experience.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-section">
+
+            <div class="footer-container">
+
+                <h1>Portfolio</h1>
+                <p style="font-weight: 800;">A responsive portfolio website built with HTML, CSS, and JavaScript, showcasing my skills, projects, and contact details.</p>
+                <p style="font-weight: 800;"><a href="#">Portfolio2025@.com</a></p>
+                <p style="font-weight: 800;">Contact no: <a href="#">+9100000000</a></p>
+                <div class="footer-icons">
+                    <i class="fa-brands fa-square-github" style="font-size:35px;"></i>
+                    <i class="fa-brands fa-linkedin" style="font-size:35px;"></i>
+                    <i class="fa-brands fa-square-twitter" style="font-size:35px;"></i>
+                    <i class="fa-brands fa-square-instagram" style="font-size:35px;"></i>
+                    <i class="fa-brands fa-square-facebook" style="font-size:35px;"></i>
+                </div>
+            </div>
+            
+        </div>
+
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
